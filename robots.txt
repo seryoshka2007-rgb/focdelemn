@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seryoshka2007-rgb.github.io/sauna-victor/sitemap.xml
+Sitemap: https://seryoshka2007-rgb.github.io/focdelemn/sitemap.xml
