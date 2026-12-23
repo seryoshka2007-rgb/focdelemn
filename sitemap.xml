@@ -1,8 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://seryoshka2007-rgb.github.io/focdelemn/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seryoshka2007-rgb.github.io/focdelemn/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://seryoshka2007-rgb.github.io/focdelemn/ro/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://seryoshka2007-rgb.github.io/focdelemn/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seryoshka2007-rgb.github.io/focdelemn/" />
+  </url>
+  <url>
+    <loc>https://seryoshka2007-rgb.github.io/focdelemn/ro/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seryoshka2007-rgb.github.io/focdelemn/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://seryoshka2007-rgb.github.io/focdelemn/ro/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://seryoshka2007-rgb.github.io/focdelemn/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seryoshka2007-rgb.github.io/focdelemn/" />
+  </url>
+  <url>
+    <loc>https://seryoshka2007-rgb.github.io/focdelemn/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seryoshka2007-rgb.github.io/focdelemn/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://seryoshka2007-rgb.github.io/focdelemn/ro/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://seryoshka2007-rgb.github.io/focdelemn/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seryoshka2007-rgb.github.io/focdelemn/" />
   </url>
 </urlset>

@@ -1,5 +1,9 @@
-# Сауна Виктор — сайт-визитка
+# Victor Sauna — business card site
 
-Статический сайт для GitHub Pages.
+Static GitHub Pages website in Russian, Romanian and English.
 
-Публичный адрес: https://seryoshka2007-rgb.github.io/focdelemn/
+- Russian: https://seryoshka2007-rgb.github.io/focdelemn/
+- Romanian: https://seryoshka2007-rgb.github.io/focdelemn/ro/
+- English: https://seryoshka2007-rgb.github.io/focdelemn/en/
+
+The language pages use canonical URLs, reciprocal hreflang links and are listed in sitemap.xml.
