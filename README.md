@@ -1,5 +1,5 @@
 # Сауна Виктор — сайт-визитка
 
-Статический сайт для GitHub Pages. Для публикации создайте GitHub-репозиторий и включите Pages из ветки `main`, папка `/ (root)`.
+Статический сайт для GitHub Pages.
 
-Перед публикацией замените `https://your-domain.example` в `robots.txt` и `sitemap.xml` на публичный адрес сайта.
+Публичный адрес: https://seryoshka2007-rgb.github.io/sauna-victor/
